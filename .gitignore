@@ -1,0 +1,23 @@
+# CodeIgniter 4 Files
+.env
+/writable/*
+!/writable/index.html
+!/writable/.htaccess
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Local/Development Files
+/scratch/
+/docs/
+*.zip
+*.log
+*.sql
+*.php_bak
+.antigravity/
+.gemini/
+
+# OS Files
+.DS_Store
+Thumbs.db
